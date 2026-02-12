@@ -5,6 +5,7 @@ import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import classification_report
+from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 
 
@@ -17,6 +18,10 @@ def main() -> None:
     X = df["text"]
     y = df["label"]
 
+    X_train, X_test, y_train, y_test = train_test_split(
+        X, y, test_size=0.25, random_state=42, stratify=y
+    )
+
     model = Pipeline(
         [
             ("tfidf", TfidfVectorizer()),
@@ -24,10 +29,10 @@ def main() -> None:
         ]
     )
 
-    model.fit(X, y)
+    model.fit(X_train, y_train)
 
-    y_pred = model.predict(X)
-    print(classification_report(y, y_pred))
+    y_pred = model.predict(X_test)
+    print(classification_report(y_test, y_pred))
 
     model_path.parent.mkdir(parents=True, exist_ok=True)
     joblib.dump(model, model_path)
