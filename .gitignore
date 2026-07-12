@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Local/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Generated logs and temporary files
+*.log
+*.tmp
+
+# Large serialized model binaries are generated locally for V1.
+models/*.joblib
+models/legacy/
+
+# Legacy packaged services and archives
+dist/
+*.zip

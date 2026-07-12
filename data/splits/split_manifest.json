@@ -1,0 +1,104 @@
+{
+  "actual_ratios": {
+    "test": 0.15042826552462527,
+    "train": 0.699678800856531,
+    "validation": 0.14989293361884368
+  },
+  "cleaned_dataset": "data/processed/posts_en_clean.csv",
+  "cleaned_dataset_hash": "d1c198539d82d10ebfff09ba80daebf966c2ff2cac18c5b329df424d6f246d84",
+  "overlap_counts": {
+    "train_vs_test": 0,
+    "train_vs_validation": 0,
+    "validation_vs_test": 0
+  },
+  "requested_ratios": {
+    "test": 0.15,
+    "train": 0.7,
+    "validation": 0.15
+  },
+  "seed": 42,
+  "source_hash": "62f63dc40aff63b0320d1071fc38d38610f5dd74a6ab34443f175f6842b38b26",
+  "splits": {
+    "test": {
+      "class_counts": {
+        "Animal": 12,
+        "Anime": 12,
+        "Daily life": 15,
+        "Design": 15,
+        "Food": 22,
+        "Game": 15,
+        "Hobby": 12,
+        "Humor": 14,
+        "Illust": 12,
+        "Job hunting": 15,
+        "Learning": 15,
+        "Math": 14,
+        "Movie": 12,
+        "Music": 15,
+        "Other": 13,
+        "Poem": 13,
+        "Programming": 15,
+        "Science": 12,
+        "Sports": 14,
+        "Trivia": 14
+      },
+      "path": "data/splits/test.csv",
+      "row_count": 281,
+      "sha256": "5bb0ae15b4cf919e95b82fe120d50c3b4c846880644adaad834ce59e5b42b73a"
+    },
+    "train": {
+      "class_counts": {
+        "Animal": 57,
+        "Anime": 59,
+        "Daily life": 70,
+        "Design": 69,
+        "Food": 102,
+        "Game": 70,
+        "Hobby": 57,
+        "Humor": 64,
+        "Illust": 57,
+        "Job hunting": 70,
+        "Learning": 69,
+        "Math": 64,
+        "Movie": 56,
+        "Music": 70,
+        "Other": 60,
+        "Poem": 59,
+        "Programming": 70,
+        "Science": 56,
+        "Sports": 64,
+        "Trivia": 64
+      },
+      "path": "data/splits/train.csv",
+      "row_count": 1307,
+      "sha256": "24ed31d7ce6468d87b6ed7df171a6e74b168acb62cea7662467a442636ce922d"
+    },
+    "validation": {
+      "class_counts": {
+        "Animal": 13,
+        "Anime": 13,
+        "Daily life": 15,
+        "Design": 14,
+        "Food": 22,
+        "Game": 15,
+        "Hobby": 13,
+        "Humor": 14,
+        "Illust": 13,
+        "Job hunting": 15,
+        "Learning": 15,
+        "Math": 13,
+        "Movie": 12,
+        "Music": 15,
+        "Other": 13,
+        "Poem": 12,
+        "Programming": 15,
+        "Science": 12,
+        "Sports": 13,
+        "Trivia": 13
+      },
+      "path": "data/splits/validation.csv",
+      "row_count": 280,
+      "sha256": "97f303f5d001fe9788498851812cf6c61f4ea3235076c29cb2dcc92e19a086a2"
+    }
+  }
+}
