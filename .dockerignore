@@ -1,0 +1,27 @@
+.git/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.vscode/
+.idea/
+dist/
+*.zip
+*.log
+*.tmp
+
+# Non-public datasets and derived split contents.
+data/processed/
+data/splits/*.csv
+data/splits/*.json
+
+# Local binary model artifacts are ignored by Git and Docker context.
+models/*.joblib
+models/legacy/
+
+# Local audit artifacts may include old workstation paths or post text.
+reports/V1_REPOSITORY_AUDIT.md
+reports/*raw*.md

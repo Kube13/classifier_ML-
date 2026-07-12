@@ -1,0 +1,60 @@
+{
+  "dataset_public_release_status": "not_approved",
+  "language": "en",
+  "original_row_count": 2110,
+  "deduplicated_row_count": 1868,
+  "exact_duplicate_rows_removed": 242,
+  "conflicting_label_text_count": 0,
+  "supported_labels": [
+    "Programming",
+    "Game",
+    "Music",
+    "Job hunting",
+    "Daily life",
+    "Design",
+    "Learning",
+    "Food",
+    "Humor",
+    "Trivia",
+    "Math",
+    "Other",
+    "Poem",
+    "Anime",
+    "Science",
+    "Sports",
+    "Movie",
+    "Hobby",
+    "Animal",
+    "Illust"
+  ],
+  "canonical_source_sha256": "62f63dc40aff63b0320d1071fc38d38610f5dd74a6ab34443f175f6842b38b26",
+  "cleaned_dataset_sha256": "d1c198539d82d10ebfff09ba80daebf966c2ff2cac18c5b329df424d6f246d84",
+  "split_seed": 42,
+  "splits": {
+    "train": {
+      "rows": 1307,
+      "ratio": 0.699678800856531,
+      "sha256": "24ed31d7ce6468d87b6ed7df171a6e74b168acb62cea7662467a442636ce922d"
+    },
+    "validation": {
+      "rows": 280,
+      "ratio": 0.14989293361884368,
+      "sha256": "97f303f5d001fe9788498851812cf6c61f4ea3235076c29cb2dcc92e19a086a2"
+    },
+    "test": {
+      "rows": 281,
+      "ratio": 0.15042826552462527,
+      "sha256": "5bb0ae15b4cf919e95b82fe120d50c3b4c846880644adaad834ce59e5b42b73a"
+    }
+  },
+  "overlap_counts": {
+    "train_vs_validation": 0,
+    "train_vs_test": 0,
+    "validation_vs_test": 0
+  },
+  "notes": [
+    "This file contains aggregate metadata only.",
+    "It does not include source post text.",
+    "The full dataset is not approved for public redistribution."
+  ]
+}

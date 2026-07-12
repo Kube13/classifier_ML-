@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+
+      - name: Check whitespace
+        run: git diff --check
+
+      - name: Verify public release file safety
+        run: python scripts/verify_public_release.py
+
+      - name: Verify model metadata and labels
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          labels = json.loads(Path("models/labels.json").read_text(encoding="utf-8"))
+          metadata = json.loads(Path("models/model_metadata.json").read_text(encoding="utf-8"))
+          policy = json.loads(Path("models/artifact_policy.json").read_text(encoding="utf-8"))
+          assert len(labels) == 20
+          assert metadata["model_version"] == "english-baseline-v1"
+          assert metadata["language"] == "en"
+          assert metadata["supported_labels"] == labels
+          assert policy["stored_in_git"] is False
+          assert len(policy["expected_sha256"]) == 64
+          PY
+
+      - name: Test API import
+        run: python -c "import api.main; print(api.main.app.title)"
+
+      - name: Run tests
+        run: python -m pytest

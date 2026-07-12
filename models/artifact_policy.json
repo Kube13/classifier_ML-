@@ -1,0 +1,13 @@
+{
+  "artifact_filename": "sns_classifier_v1.joblib",
+  "expected_path": "models/sns_classifier_v1.joblib",
+  "expected_sha256": "ea22db0362c41ce1156f225cd3dcaeae1f83b1e4270c6dce4bbeb4b517c558a8",
+  "expected_size_bytes": 9905140,
+  "model_version": "english-baseline-v1",
+  "release_asset_url": "https://github.com/Kube13/sns-post-classifier/releases/download/v1.0.0/sns_classifier_v1.joblib",
+  "release_asset_url_status": "placeholder_not_published",
+  "stored_in_git": false,
+  "planned_distribution": "GitHub Release asset after dataset and model distribution review",
+  "requires_dataset_license_review": true,
+  "auto_download_in_tests": false
+}

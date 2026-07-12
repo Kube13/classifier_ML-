@@ -1,0 +1,43 @@
+model_version: "english-baseline-v1"
+language: "en"
+seed: 42
+
+data:
+  train: "data/splits/train.csv"
+  validation: "data/splits/validation.csv"
+  test: "data/splits/test.csv"
+  split_manifest: "data/splits/split_manifest.json"
+
+features:
+  word:
+    analyzer: "word"
+    ngram_range: [1, 2]
+    min_df: 1
+    max_features: 250000
+    lowercase: true
+  char:
+    analyzer: "char_wb"
+    ngram_range: [3, 5]
+    min_df: 1
+    max_features: 300000
+    lowercase: true
+
+models:
+  logistic_regression:
+    C: 1.0
+    class_weight: "balanced"
+    max_iter: 1000
+    solver: "lbfgs"
+  calibrated_linear_svm:
+    C: 1.0
+    class_weight: "balanced"
+    dual: "auto"
+    calibration_method: "sigmoid"
+    calibration_cv: 3
+
+outputs:
+  reports_dir: "reports"
+  models_dir: "models"
+  model_path: "models/sns_classifier_v1.joblib"
+  labels_path: "models/labels.json"
+  metadata_path: "models/model_metadata.json"

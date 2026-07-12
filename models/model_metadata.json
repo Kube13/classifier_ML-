@@ -1,0 +1,327 @@
+{
+  "artifact_creation_timestamp": "2026-07-12T04:11:17+00:00",
+  "calibration_status": {
+    "base_model": "LinearSVC",
+    "cv": 3,
+    "enabled": true,
+    "fit_data": "training split only",
+    "method": "sigmoid",
+    "model": "CalibratedClassifierCV",
+    "probability_source": "calibrated_svm_sigmoid"
+  },
+  "canonical_dataset_hash": "62f63dc40aff63b0320d1071fc38d38610f5dd74a6ab34443f175f6842b38b26",
+  "cleaned_dataset_hash": "d1c198539d82d10ebfff09ba80daebf966c2ff2cac18c5b329df424d6f246d84",
+  "feature_configuration": {
+    "char": {
+      "analyzer": "char_wb",
+      "lowercase": true,
+      "max_features": 300000,
+      "min_df": 1,
+      "ngram_range": [
+        3,
+        5
+      ]
+    },
+    "word": {
+      "analyzer": "word",
+      "lowercase": true,
+      "max_features": 250000,
+      "min_df": 1,
+      "ngram_range": [
+        1,
+        2
+      ]
+    }
+  },
+  "language": "en",
+  "model_version": "english-baseline-v1",
+  "probability_source": "calibrated_svm_sigmoid",
+  "python_version": "3.12.3",
+  "selected_model_type": "calibrated_linear_svm",
+  "sklearn_version": "1.4.2",
+  "split_manifest_hash": "f0fff577e25f9bc6742d42a14af3497181908e8cdc432d4b8e893e561a6a8c2b",
+  "supported_labels": [
+    "Programming",
+    "Game",
+    "Music",
+    "Job hunting",
+    "Daily life",
+    "Design",
+    "Learning",
+    "Food",
+    "Humor",
+    "Trivia",
+    "Math",
+    "Other",
+    "Poem",
+    "Anime",
+    "Science",
+    "Sports",
+    "Movie",
+    "Hobby",
+    "Animal",
+    "Illust"
+  ],
+  "test_metrics": {
+    "accuracy": 0.8505338078291815,
+    "macro_f1": 0.8515230518586885,
+    "per_class": {
+      "Animal": {
+        "f1": 0.8888888888888888,
+        "precision": 0.8,
+        "recall": 1.0,
+        "support": 12
+      },
+      "Anime": {
+        "f1": 0.8695652173913043,
+        "precision": 0.9090909090909091,
+        "recall": 0.8333333333333334,
+        "support": 12
+      },
+      "Daily life": {
+        "f1": 0.8,
+        "precision": 0.8,
+        "recall": 0.8,
+        "support": 15
+      },
+      "Design": {
+        "f1": 0.8823529411764706,
+        "precision": 0.7894736842105263,
+        "recall": 1.0,
+        "support": 15
+      },
+      "Food": {
+        "f1": 0.875,
+        "precision": 0.8076923076923077,
+        "recall": 0.9545454545454546,
+        "support": 22
+      },
+      "Game": {
+        "f1": 0.7692307692307693,
+        "precision": 0.9090909090909091,
+        "recall": 0.6666666666666666,
+        "support": 15
+      },
+      "Hobby": {
+        "f1": 0.9230769230769231,
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "support": 12
+      },
+      "Humor": {
+        "f1": 0.8,
+        "precision": 0.9090909090909091,
+        "recall": 0.7142857142857143,
+        "support": 14
+      },
+      "Illust": {
+        "f1": 0.8695652173913043,
+        "precision": 0.9090909090909091,
+        "recall": 0.8333333333333334,
+        "support": 12
+      },
+      "Job hunting": {
+        "f1": 0.9285714285714286,
+        "precision": 1.0,
+        "recall": 0.8666666666666667,
+        "support": 15
+      },
+      "Learning": {
+        "f1": 0.7222222222222222,
+        "precision": 0.6190476190476191,
+        "recall": 0.8666666666666667,
+        "support": 15
+      },
+      "Math": {
+        "f1": 0.8888888888888888,
+        "precision": 0.9230769230769231,
+        "recall": 0.8571428571428571,
+        "support": 14
+      },
+      "Movie": {
+        "f1": 0.8333333333333334,
+        "precision": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "support": 12
+      },
+      "Music": {
+        "f1": 0.8148148148148148,
+        "precision": 0.9166666666666666,
+        "recall": 0.7333333333333333,
+        "support": 15
+      },
+      "Other": {
+        "f1": 0.96,
+        "precision": 1.0,
+        "recall": 0.9230769230769231,
+        "support": 13
+      },
+      "Poem": {
+        "f1": 0.8333333333333334,
+        "precision": 0.9090909090909091,
+        "recall": 0.7692307692307693,
+        "support": 13
+      },
+      "Programming": {
+        "f1": 0.8148148148148148,
+        "precision": 0.9166666666666666,
+        "recall": 0.7333333333333333,
+        "support": 15
+      },
+      "Science": {
+        "f1": 0.782608695652174,
+        "precision": 0.8181818181818182,
+        "recall": 0.75,
+        "support": 12
+      },
+      "Sports": {
+        "f1": 0.7741935483870968,
+        "precision": 0.7058823529411765,
+        "recall": 0.8571428571428571,
+        "support": 14
+      },
+      "Trivia": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 14
+      }
+    },
+    "weighted_f1": 0.8506443118379434
+  },
+  "test_row_count": 281,
+  "training_date": "2026-07-12T04:11:17+00:00",
+  "training_row_count": 1307,
+  "uncertainty_strategy_status": {
+    "reason": "No validation-calibrated uncertainty threshold was established in Checkpoint 2.",
+    "uncertainty_enabled": false
+  },
+  "validation_metrics": {
+    "accuracy": 0.8357142857142857,
+    "macro_f1": 0.8360717204626941,
+    "per_class": {
+      "Animal": {
+        "f1": 0.8461538461538461,
+        "precision": 0.8461538461538461,
+        "recall": 0.8461538461538461,
+        "support": 13
+      },
+      "Anime": {
+        "f1": 0.75,
+        "precision": 0.8181818181818182,
+        "recall": 0.6923076923076923,
+        "support": 13
+      },
+      "Daily life": {
+        "f1": 0.7428571428571429,
+        "precision": 0.65,
+        "recall": 0.8666666666666667,
+        "support": 15
+      },
+      "Design": {
+        "f1": 0.9655172413793104,
+        "precision": 0.9333333333333333,
+        "recall": 1.0,
+        "support": 14
+      },
+      "Food": {
+        "f1": 0.8636363636363636,
+        "precision": 0.8636363636363636,
+        "recall": 0.8636363636363636,
+        "support": 22
+      },
+      "Game": {
+        "f1": 0.7647058823529411,
+        "precision": 0.6842105263157895,
+        "recall": 0.8666666666666667,
+        "support": 15
+      },
+      "Hobby": {
+        "f1": 0.8333333333333334,
+        "precision": 0.9090909090909091,
+        "recall": 0.7692307692307693,
+        "support": 13
+      },
+      "Humor": {
+        "f1": 0.88,
+        "precision": 1.0,
+        "recall": 0.7857142857142857,
+        "support": 14
+      },
+      "Illust": {
+        "f1": 0.9166666666666666,
+        "precision": 1.0,
+        "recall": 0.8461538461538461,
+        "support": 13
+      },
+      "Job hunting": {
+        "f1": 0.875,
+        "precision": 0.8235294117647058,
+        "recall": 0.9333333333333333,
+        "support": 15
+      },
+      "Learning": {
+        "f1": 0.8484848484848485,
+        "precision": 0.7777777777777778,
+        "recall": 0.9333333333333333,
+        "support": 15
+      },
+      "Math": {
+        "f1": 0.9166666666666666,
+        "precision": 1.0,
+        "recall": 0.8461538461538461,
+        "support": 13
+      },
+      "Movie": {
+        "f1": 0.8275862068965517,
+        "precision": 0.7058823529411765,
+        "recall": 1.0,
+        "support": 12
+      },
+      "Music": {
+        "f1": 0.7407407407407407,
+        "precision": 0.8333333333333334,
+        "recall": 0.6666666666666666,
+        "support": 15
+      },
+      "Other": {
+        "f1": 0.88,
+        "precision": 0.9166666666666666,
+        "recall": 0.8461538461538461,
+        "support": 13
+      },
+      "Poem": {
+        "f1": 0.8,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "support": 12
+      },
+      "Programming": {
+        "f1": 0.8148148148148148,
+        "precision": 0.9166666666666666,
+        "recall": 0.7333333333333333,
+        "support": 15
+      },
+      "Science": {
+        "f1": 0.8,
+        "precision": 0.7692307692307693,
+        "recall": 0.8333333333333334,
+        "support": 12
+      },
+      "Sports": {
+        "f1": 0.6923076923076923,
+        "precision": 0.6923076923076923,
+        "recall": 0.6923076923076923,
+        "support": 13
+      },
+      "Trivia": {
+        "f1": 0.9629629629629629,
+        "precision": 0.9285714285714286,
+        "recall": 1.0,
+        "support": 13
+      }
+    },
+    "weighted_f1": 0.8362232588786124
+  },
+  "validation_row_count": 280
+}

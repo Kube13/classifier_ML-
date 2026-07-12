@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SNS Post Classifier</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="intro" aria-labelledby="title">
+        <div>
+          <p class="badge">English only</p>
+          <h1 id="title">SNS Post Classifier</h1>
+          <p class="lede">
+            Classify one short social-media-style post into one of 20 predefined content categories.
+          </p>
+        </div>
+        <div class="model-panel" aria-live="polite">
+          <span class="muted">Model</span>
+          <strong id="modelVersion">Loading...</strong>
+        </div>
+      </section>
+
+      <section class="notice" aria-label="Important limitations">
+        Predictions may be uncertain or wrong. This is not a moderation, safety, emotion, or personality classifier.
+        Submitted text is processed locally by this app and is not stored.
+      </section>
+
+      <section class="workspace" aria-labelledby="classifyHeading">
+        <div class="input-panel">
+          <h2 id="classifyHeading">Classify a post</h2>
+          <label for="postText">Short SNS post</label>
+          <textarea
+            id="postText"
+            name="postText"
+            rows="7"
+            maxlength="500"
+            placeholder="I finished building my React portfolio"
+          ></textarea>
+          <div class="input-footer">
+            <span id="charCounter">0 / 500</span>
+            <span id="validationMessage" class="error" role="alert"></span>
+          </div>
+          <div class="examples" aria-label="Safe example posts">
+            <button type="button" data-example="I finished building my React portfolio">React portfolio</button>
+            <button type="button" data-example="I tried a new ramen recipe after work">Ramen recipe</button>
+            <button type="button" data-example="Studying linear algebra proofs for tomorrow">Math study</button>
+            <button type="button" data-example="The new anime episode had beautiful background art">Anime episode</button>
+          </div>
+          <button id="classifyButton" class="primary" type="button">Classify</button>
+        </div>
+
+        <div class="results-panel" aria-labelledby="resultsHeading">
+          <h2 id="resultsHeading">Top predictions</h2>
+          <div id="loadingState" class="loading" hidden>Classifying...</div>
+          <div id="results" class="results" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <details class="categories-panel">
+        <summary>All 20 categories</summary>
+        <ul id="categoryList" class="category-list"></ul>
+      </details>
+    </main>
+    <script src="/static/app.js" defer></script>
+  </body>
+</html>

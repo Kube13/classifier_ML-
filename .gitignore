@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Local/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Generated logs and temporary files
+*.log
+*.tmp
+
+# Non-public local datasets.
+# The full source dataset and derived cleaned/split CSVs are not approved
+# for public redistribution. Keep them locally, but do not publish them.
+data/processed/*.csv
+data/processed/*.json
+data/splits/*.csv
+data/splits/*.json
+!data/processed/.gitkeep
+!data/splits/split_manifest.json
+
+# Large serialized model binaries are generated locally for V1.
+models/*.joblib
+models/legacy/
+
+# Local audit artifacts may contain workstation paths or post examples.
+reports/V1_REPOSITORY_AUDIT.md
+reports/*raw*.md
+
+# Legacy packaged services and archives
+dist/
+*.zip
