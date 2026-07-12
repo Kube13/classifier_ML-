@@ -6,11 +6,13 @@ This dataset supports Version 1 of an English short SNS post category classifier
 
 ## Canonical Dataset
 
-The canonical training input is:
+The canonical local training input is:
 
 ```text
 data/processed/posts_en.csv
 ```
+
+This full file is not approved for public redistribution and is intentionally excluded from the public repository candidate. Public tests and examples use `data/sample/posts_en_sample.csv`.
 
 Required schema:
 

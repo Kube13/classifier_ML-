@@ -53,6 +53,14 @@ def resolve_path(value: str | Path) -> Path:
     return path if path.is_absolute() else PROJECT_ROOT / path
 
 
+def stable_path(value: str | Path) -> str:
+    path = resolve_path(value)
+    try:
+        return path.resolve().relative_to(PROJECT_ROOT.resolve()).as_posix()
+    except ValueError:
+        return path.as_posix()
+
+
 def load_dataset(path: Path) -> tuple[list[str], list[str], list[dict[str, str]]]:
     fieldnames, rows = read_csv_rows(path)
     validate_required_columns(fieldnames)
@@ -473,7 +481,7 @@ def train_from_config(config_path: Path) -> dict[str, Any]:
         "selected_model": selected_model,
         "metrics": test_metrics,
         "split": "test",
-        "test_path": str(resolve_path(config["data"]["test"])),
+        "test_path": stable_path(config["data"]["test"]),
     }
     write_json(reports_dir / "test_metrics.json", test_report)
     write_classification_report_md(reports_dir / "classification_report.md", test_y, test_predictions, "Final Test Classification Report")

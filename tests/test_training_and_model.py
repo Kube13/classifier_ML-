@@ -5,6 +5,7 @@ from pathlib import Path
 
 import joblib
 import numpy as np
+import pytest
 
 from src.config import CATEGORIES, DEFAULT_LABELS_OUT, DEFAULT_METADATA_OUT, DEFAULT_MODEL_OUT
 from src.inference.predict import load_bundle, predict_text
@@ -101,7 +102,8 @@ def test_saved_model_can_be_loaded_and_prediction_uses_labels_json(tmp_path: Pat
 
 
 def test_final_saved_artifact_loads_and_predicts_canonical_labels():
-    assert DEFAULT_MODEL_OUT.exists(), "Run python -m src.training.train --config configs/v1_english.yaml first"
+    if not DEFAULT_MODEL_OUT.exists():
+        pytest.skip("Local model artifact is not tracked; train locally or download a reviewed release asset.")
     assert DEFAULT_LABELS_OUT.exists()
     assert DEFAULT_METADATA_OUT.exists()
 

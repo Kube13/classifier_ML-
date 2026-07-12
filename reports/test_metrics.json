@@ -129,5 +129,5 @@
   "model_version": "english-baseline-v1",
   "selected_model": "calibrated_linear_svm",
   "split": "test",
-  "test_path": "/mnt/c/Users/Helios Neo 16/sns-post-classifier-v1/data/splits/test.csv"
+  "test_path": "data/splits/test.csv"
 }
